@@ -1,4 +1,4 @@
-Since FoxyProxy 7.5, you can now import proxy lists.
+Since FoxyProxy 7.5, you can now import proxy lists by copying/pasting them into this screen:
 
 ![import-bulk](https://user-images.githubusercontent.com/5875610/87834644-2e682880-c848-11ea-9c53-6ee0d7da6c78.jpg)
 
