@@ -1,7 +1,18 @@
 ![import-bulk](https://user-images.githubusercontent.com/5875610/87834644-2e682880-c848-11ea-9c53-6ee0d7da6c78.jpg)
 
+# Simple Format
+With this format, you can quickly specify a list of proxy servers by IP address/DNS name, port, and optional username/password. The format is:
+
+`ip:port:username:password`
+
+For example:<br>
+`192.1681.1.1:3128`<br>
+`192.1681.1.2:666:johnConnor:hunterKiller2`<br>
+`foo.foxyproxy.com:8711`<br>
+`bar.foxyproxy.io:19001`
+
 # Complete Format
-Using this format, you can specify all aspects of proxy settings. The only required parameters are _protocol_ and _server_.
+With this format, you can specify all aspects of proxy settings. The only required parameters are _protocol_ and _server_.
 
 > `protocol://username:password@server:port?color=00ff00&title=some%20title&proxyDns=false&enabed=false&countryCode=DE&country=Germany&patternIncludesAll=false&patternExcludesIntranet=false`
 
