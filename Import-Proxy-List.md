@@ -20,7 +20,7 @@ With this format, you can specify all aspects of proxy settings. The only requir
 
 | name 	| description 	| required 	| example 	| default 	| notes 	|
 |-	|-	|-	|-	|-	|-	|
-| protocol 	| proxy server type 	| yes 	| proxy:// 	| none 	| **proxy**: http proxy server<br>**http**: http proxy server<br>**https**: ssl/tls proxy server<br>**ssl**: ssl/tls proxy server<br>**socks**: SOCKS5 proxy server<br>**socks5**: SOCKS5 proxy server<br>**socks4**: SOCKS4 proxy server 	|
+| protocol 	| proxy server type 	| yes 	| proxy:// 	| none 	| **http**: http proxy server<br>**https**: ssl/tls proxy server<br>**ssl**: ssl/tls proxy server<br>**socks**: SOCKS5 proxy server<br>**socks5**: SOCKS5 proxy server<br>**socks4**: SOCKS4 proxy server 	|
 | username 	| proxy server username, if any 	| no 	| johnConnor 	| none 	|  	|
 | password 	| proxy server password, if any 	| no 	| hunterKiller 	| none 	|  	|
 | server 	| proxy server ip address or DNS name 	| yes 	| 192.168.1.1 	| none 	|  	|
