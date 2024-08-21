@@ -16,7 +16,7 @@ For example:<br>
 # Complete Format
 With this format, you can specify all aspects of proxy settings. The only required parameters are _protocol_ and _server_.
 
-> `protocol://username:password@server:port?color=00ff00&title=some%20title&proxyDns=false&enabed=false&countryCode=DE&country=Germany&patternIncludesAll=false&patternExcludesIntranet=false`
+> `protocol://username:password@server:port?color=00ff00&title=some%20title&proxyDns=false&enabled=false&countryCode=DE&country=Germany&patternIncludesAll=false&patternExcludesIntranet=false`
 
 | name 	| description 	| required 	| example 	| default 	| notes 	|
 |-	|-	|-	|-	|-	|-	|
